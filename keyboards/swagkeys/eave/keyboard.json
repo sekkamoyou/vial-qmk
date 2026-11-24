@@ -1,6 +1,6 @@
 {
-    "manufacturer": "CZMAO",
-    "keyboard_name": "Swagkeys Eave",
+    "manufacturer": "Swagkeys",
+    "keyboard_name": "Eave65 Plus",
     "maintainer": "Swagkeys",
     "bootloader": "stm32duino",
     "build": {

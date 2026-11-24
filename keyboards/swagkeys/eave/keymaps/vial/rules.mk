@@ -1,6 +1,9 @@
 VIA_ENABLE = yes
 VIAL_ENABLE = yes
 
+# 2026-11-04: Include runtime NKRO support.
+NKRO_ENABLE = yes
+
 RGBLIGHT_ENABLE = yes
 
 LTO_ENABLE = yes

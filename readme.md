@@ -1,3 +1,5 @@
+> This fork contains an unofficial Swagkeys Eave65 Plus Vial build. See the [build and installation guide](keyboards/swagkeys/eave/EAVE65_PLUS_VIAL.md) and the [firmware release](https://github.com/sekkamoyou/vial-qmk/releases/tag/eave65-plus-v1.0.0).
+
 # Quantum Mechanical Keyboard Firmware
 
 [![Current Version](https://img.shields.io/github/tag/qmk/qmk_firmware.svg)](https://github.com/qmk/qmk_firmware/tags)
